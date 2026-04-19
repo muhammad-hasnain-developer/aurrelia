@@ -1,0 +1,14 @@
+{
+    "name": "luxehome/ecommerce",
+    "description": "LUXEHOME Furniture E-commerce Platform",
+    "type": "project",
+    "require": {
+        "stripe/stripe-php": "^12.0",
+        "paypal/paypal-checkout-sdk": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Luxehome\\": "src/"
+        }
+    }
+}
